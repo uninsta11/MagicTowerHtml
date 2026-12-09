@@ -1,5 +1,4 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
-<title>Magic Tower</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Magic Tower</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&display=swap">
 <style>
@@ -109,6 +108,17 @@ tbody th { font-weight: 500; }
   #newRun { flex: 2 1 220px; }
   .dpad { display: grid; }
   #banner { font-size: 26px; }
+  .hud { padding: 8px; gap: 6px; }
+  .hud header { margin: 0; } .hud h1:empty { display: none; } .hud .meta { margin: 0; font-size: 11px; }
+  .floor #floorLbl { font-size: 16px; } .floor { font-size: 12px; }
+  .stats { grid-template-columns: repeat(6, 1fr); gap: 4px; }
+  .stats div { padding: 4px 2px; text-align: center; }
+  .stats dt { font-size: 10px; letter-spacing: 0; }
+  .stats dd { font-size: 15px; }
+  .keys { gap: 12px; } .keys img { width: 24px; height: 24px; } .keys span { font-size: 15px; }
+  .actions { gap: 6px; } .actions .btn { padding: 6px 8px; font-size: 13px; } #manual { flex: 0 0 auto; white-space: nowrap; }
+  #newRun { min-width: 0; } #newRun input { min-width: 0; width: 100%; font-size: 13px; }
+  .fly { gap: 5px; } .fly .btn { font-size: 11px; padding: 6px 2px; }
 }
 @media (prefers-reduced-motion: reduce) { .frame.hit, #banner.show { animation: none; } #banner.show { opacity: 1; } }
 .fly { display: flex; gap: 8px; } .fly .btn { flex: 1; padding: 8px 2px; white-space: nowrap; font-size: 12px; }
@@ -1324,5 +1334,3 @@ tbody th { font-weight: 500; }
   loadAll(() => { newGameSoon(''); });
 })();
 </script>
-
-</body></html>
